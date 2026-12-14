@@ -1,8 +1,9 @@
 # Current problem
 It seem that Cosine Similarity cannot distinguish the differences, Ref\[1]. Since it fail to capture the different between **Antonym** and **Unrelated** due to low Cosine Similarity score.
 
-![[Senior work/MR8-10/Attachments/Pasted image 20261214150941.png]]
+![](Senior%20work/MR8-10/Attachments/Pasted%20image%2020261214151231.png)
 *Source: [Google Colab](https://colab.research.google.com/drive/1k5RQIGEqlJwX9vnqaV4e5dtADkP14bVd?usp=sharing)*
+
 According to figure above, the sentence is encode with *"paraphrase-MiniLM-L6-v2"*. Then plot on graph with the help of PCA for dimension reduction. 
 The problem is that Cosine score is similar between **Unrelated** and **Antonym** as seen with {Pair2(0.6932), Pair4(0.6448)}.
 
